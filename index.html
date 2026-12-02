@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Museum of Historic European Jewellery — Eight Centuries Worn Close to the Skin</title>
+  <meta name="description" content="An immersive virtual museum of historic European jewellery, from the medieval reliquary to Art Deco geometry. Twenty-four masterworks with 1080 HD museum photography, raking-light reliefs, and photorealistic 3D digital replicas you may turn in the round.">
+  <meta name="theme-color" content="#1c0505">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231c0505'/%3E%3Cpath d='M14 44 L22 20 L32 36 L42 20 L50 44' fill='none' stroke='%23d9a441' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='32' cy='13' r='4' fill='%23d1224a'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Cinzel:wght@400;500;600&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=11">
+</head>
+<body>
+  <div id="loader" role="status" aria-label="Opening the galleries">
+    <div class="loader-mark">
+      <span class="loader-mono">MVJE</span>
+      <span class="loader-line"><i></i></span>
+      <span class="loader-text">OPENING THE GALLERIES</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="#/" aria-label="Return to the Grand Hall">
+      <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+        <rect x="2" y="2" width="60" height="60" rx="14" fill="none" stroke="currentColor" stroke-width="2.5"/>
+        <path d="M16 46 L24 20 L32 38 L40 20 L48 46" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="32" cy="13" r="3.5" fill="#d1224a"/>
+      </svg>
+      <span class="brand-text">
+        <strong>Museum of Historic European Jewellery</strong>
+        <em>MVJE · EST. MMXXVI</em>
+      </span>
+    </a>
+    <nav class="site-nav" aria-label="Gallery navigation">
+      <a href="#/" class="nav-home">Grand Hall</a>
+      <a href="#/chronicle" class="nav-home" id="nav-chronicle">Chronicle</a>
+      <div id="nav-periods" class="nav-periods" aria-label="Periods"></div>
+    </nav>
+  </header>
+
+  <main id="app"></main>
+
+  <footer class="site-footer">
+    <div class="footer-orna">
+      <svg viewBox="0 0 240 24" aria-hidden="true"><path d="M4 12 Q 30 2 56 12 T 108 12 T 160 12 T 212 12" fill="none" stroke="currentColor" stroke-width="1.4"/><circle cx="120" cy="12" r="3.2" fill="currentColor"/></svg>
+    </div>
+    <p class="footer-name">Museum of Historic European Jewellery</p>
+    <p class="footer-en">MVJE · EIGHT CENTURIES · TWENTY-FOUR MASTERWORKS · MMXXVI</p>
+    <p class="footer-note">Open all year · Admission free — Museum photographs and three-dimensional models are digital restorations created for this collection</p>
+  </footer>
+
+  <div id="curtain" aria-hidden="true">
+    <span class="curtain-mono">MVJE</span>
+    <span class="curtain-bar top"></span>
+    <span class="curtain-bar bottom"></span>
+  </div>
+
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "./vendor/three/three.module.js",
+      "three/addons/": "./vendor/three/addons/"
+    }
+  }
+  </script>
+  <script type="module" src="js/app.js?v=11"></script>
+</body>
+</html>
